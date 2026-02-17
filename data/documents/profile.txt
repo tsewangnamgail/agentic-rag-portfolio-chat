@@ -1,0 +1,45 @@
+Name: TSEWANG NAMGAIL
+
+Education:
+- B.Tech in Computer Science
+- Strong foundation in Data Structures, Algorithms, and Machine Learning
+
+Technical Skills:
+- Programming: Python, Java
+- Machine Learning: TensorFlow, Keras, CNN, Transfer Learning
+- DevOps: Docker, Jenkins
+- Cloud: AWS (EC2, S3, IAM)
+- Databases: SQL
+- Tools: Git, GitHub
+
+Projects:
+
+1. Skin Cancer Classification System
+Description:
+Built a deep learning model to classify dermoscopic skin lesion images into multiple categories.
+Used Convolutional Neural Networks and transfer learning.
+Implemented data preprocessing, augmentation, model training, validation, and fine-tuning.
+Deployed using Docker and integrated CI/CD with Jenkins.
+
+Tech Stack:
+Python, TensorFlow, Keras, Docker, Jenkins
+
+2. RAG + Agent AI Chat Application
+Description:
+Built a conversational AI system using Retrieval-Augmented Generation (RAG) and Agent-based architecture.
+Used Chroma vector database for document retrieval.
+Used Groq LLM for inference.
+Implemented modular architecture with Streamlit frontend.
+
+Tech Stack:
+Python, Streamlit, ChromaDB, Groq API
+
+Experience:
+- Strong interest in AI system design
+- Focused on scalable architecture
+- Learning DevOps and Cloud engineering
+
+Career Goals:
+- Become an AI Engineer
+- Build scalable AI-powered applications
+- Work on production-level ML systems
